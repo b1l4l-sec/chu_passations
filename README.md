@@ -1,66 +1,182 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🏥 CHU Passations - Gestionnaire des Passations
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## 📋 Description
 
-## About Laravel
+CHU Passations est une application web complète conçue pour gérer les passations de service au Centre Hospitalier Universitaire de Fès. Cette plateforme facilite la documentation, le suivi et la traçabilité des handovers entre différents membres du personnel médical et administratif.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ✨ Caractéristiques Principales
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- ✅ **Authentification Sécurisée** - Système de connexion robuste et sécurisé
+- 📊 **Tableau de Bord Intuitif** - Vue d'ensemble complète de toutes les passations
+- 📝 **Création de Passations** - Interface simplifiée pour créer de nouvelles passations
+- ✏️ **Modification des Passations** - Édition facile des passations existantes
+- 📜 **Historique Complet** - Traçabilité complète de toutes les opérations
+- 📁 **Gestion des Fichiers** - Upload et gestion des documents associés
+- 🔐 **Contrôle d'Accès** - Gestion des rôles et permissions
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🖼️ Aperçu de l'Application
 
-## Learning Laravel
+### Écran de Connexion
+![Login Screen](LogInScreen.png)
+*Interface de connexion sécurisée pour accéder à l'application*
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### Tableau de Bord Principal
+![Dashboard](DashboardScreen.png)
+*Vue d'ensemble des passations actives et récentes*
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+### Écran de Passation
+![Passation Screen](PassationScreen.png)
+*Formulaire de création/consultation des passations*
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains over 2000 video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### Écran de Modification
+![Modification Screen](ModifScreen.png)
+*Interface de modification des passations existantes*
 
-## Laravel Sponsors
+### Historique et Suivi
+![Historique](HistoriqScreen.png)
+*Historique complet de toutes les passations effectuées*
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the Laravel [Patreon page](https://patreon.com/taylorotwell).
+## 🛠️ Stack Technologique
 
-### Premium Partners
+### Backend
+- **Framework** : Laravel 10
+- **Langage** : PHP
+- **Base de Données** :  MySQL/PostgreSQL
+- **Authentication** : Laravel Auth
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Cubet Techno Labs](https://cubettech.com)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[Many](https://www.many.co.uk)**
-- **[Webdock, Fast VPS Hosting](https://www.webdock.io/en)**
-- **[DevSquad](https://devsquad.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[OP.GG](https://op.gg)**
-- **[WebReinvent](https://webreinvent.com/?utm_source=laravel&utm_medium=github&utm_campaign=patreon-sponsors)**
-- **[Lendio](https://lendio.com)**
+### Frontend
+- **Framework** :  Vue.js / React (selon la configuration)
+- **Styling** :  Tailwind CSS
+- **Build Tool** : Vite
+- **Package Manager** : NPM
 
-## Contributing
+### Outils Additionnels
+- **Process Manager** : PM2 (ecosystem. config.js)
+- **Testing** : PHPUnit
+- **Linting** : EditorConfig
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🚀 Installation et Setup
 
-## Code of Conduct
+### Prérequis
+- PHP 8.0+
+- Node.js 16+
+- Composer
+- Git
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### Étapes d'Installation
 
-## Security Vulnerabilities
+1. **Cloner le Repository**
+```bash
+git clone https://github.com/b1l4l-sec/chu_passations.git
+cd chu_passations
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+2. **Installer les dépendances PHP**
+```bash
+composer install
+```
 
-## License
+3. **Installer les dépendances Node.js**
+```bash
+npm install
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+4. **Configurer l'environnement**
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+5. **Configurer la base de données**
+```bash
+# Éditer le fichier .env avec vos paramètres de BD
+php artisan migrate
+```
+
+6. **Compiler les assets**
+```bash
+npm run build
+```
+
+7. **Démarrer l'application**
+```bash
+php artisan serve
+```
+
+L'application sera accessible à `http://localhost:8000`
+
+## 📁 Structure du Projet
+
+```
+chu_passations/
+├── app/                    # Code applicatif Laravel
+├── bootstrap/              # Fichiers de démarrage
+├── config/                 # Fichiers de configuration
+├── database/               # Migrations et seeders
+├── public/                 # Fichiers publics
+├── resources/              # Vues et assets
+├── routes/                 # Définition des routes
+├── storage/                # Stockage des fichiers
+├── tests/                  # Tests unitaires
+├── . env.example            # Exemple de configuration
+├── composer.json           # Dépendances PHP
+├── package.json            # Dépendances Node.js
+├── vite.config.js          # Configuration Vite
+├── tailwind.config.js      # Configuration Tailwind
+└── server.js               # Serveur personnalisé
+```
+
+## 🔧 Configuration
+
+### Variables d'Environnement
+Consultez le fichier `.env.example` pour les variables nécessaires :
+- `APP_NAME` - Nom de l'application
+- `APP_ENV` - Environnement (local, production)
+- `DB_*` - Paramètres de base de données
+- Autres configurations spécifiques
+
+Pour plus de détails sur la configuration, consultez [. env.example](.env.example)
+
+## 📤 Gestion des Fichiers
+
+Pour des informations détaillées sur le téléchargement et la gestion des fichiers, consultez [FILE_UPLOAD_README.md](FILE_UPLOAD_README.md)
+
+## 🐛 Correctifs Appliqués
+
+Un historique complet des correctifs et amélirations apportées est disponible dans [FIXES_APPLIED.md](FIXES_APPLIED.md)
+
+## 🤝 Contribution
+
+Les contributions sont bienvenues ! Pour contribuer : 
+
+1. Fork le projet
+2. Créer une branche pour votre fonctionnalité (`git checkout -b feature/AmazingFeature`)
+3. Commit vos changements (`git commit -m 'Add some AmazingFeature'`)
+4. Push vers la branche (`git push origin feature/AmazingFeature`)
+5. Ouvrir une Pull Request
+
+## 📝 Licence
+
+Ce projet est sous licence MIT.  Consultez le fichier LICENSE pour plus de détails.
+
+## 👤 Auteur
+
+**b1l4l-sec**
+- GitHub:  [@b1l4l-sec](https://github.com/b1l4l-sec)
+
+## 📧 Support
+
+Pour toute question ou problème, veuillez ouvrir une issue sur le [GitHub Repository](https://github.com/b1l4l-sec/chu_passations/issues)
+
+## 🙏 Remerciements
+
+- Laravel Framework
+- Vue.js Community
+- Tailwind CSS
+- Tous les contributeurs et utilisateurs
+
+---
+
+**Dernière mise à jour** :  Janvier 2026
+
+Construit avec ❤️ pour le CHU de Fès
