@@ -159,11 +159,6 @@ Les contributions sont bienvenues ! Pour contribuer :
 
 Ce projet est sous licence MIT.  Consultez le fichier LICENSE pour plus de détails.
 
-## 👤 Auteur
-
-**b1l4l-sec**
-- GitHub:  [@b1l4l-sec](https://github.com/b1l4l-sec)
-
 ## 📧 Support
 
 Pour toute question ou problème, veuillez ouvrir une issue sur le [GitHub Repository](https://github.com/b1l4l-sec/chu_passations/issues)
